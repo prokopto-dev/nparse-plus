@@ -1,0 +1,253 @@
+{
+  "benchmarks": {
+    "test_bench_bus_publish[0]": {
+      "extra": {},
+      "group": "bus",
+      "max": 4.029000001537497e-06,
+      "mean": 2.420487064011608e-07,
+      "median": 2.384999959303968e-07,
+      "min": 2.252000001590204e-07,
+      "rounds": 195925,
+      "stddev": 4.162410790010059e-08
+    },
+    "test_bench_bus_publish[10]": {
+      "extra": {},
+      "group": "bus",
+      "max": 1.0938599996279662e-05,
+      "mean": 1.0326929553147624e-06,
+      "median": 1.0226000085822307e-06,
+      "min": 8.911999998417741e-07,
+      "rounds": 195580,
+      "stddev": 1.1162985023094863e-07
+    },
+    "test_bench_bus_publish[1]": {
+      "extra": {},
+      "group": "bus",
+      "max": 4.018300001007447e-06,
+      "mean": 3.5684445934017996e-07,
+      "median": 3.46599995282304e-07,
+      "min": 3.1760000069880333e-07,
+      "rounds": 176026,
+      "stddev": 7.162183633737824e-08
+    },
+    "test_bench_bus_publish[50]": {
+      "extra": {},
+      "group": "bus",
+      "max": 4.402100000788778e-05,
+      "mean": 4.040492551481301e-06,
+      "median": 3.993000007085357e-06,
+      "min": 3.4909999726551177e-06,
+      "rounds": 127812,
+      "stddev": 5.138388448454822e-07
+    },
+    "test_bench_bus_publish_to_firehose": {
+      "extra": {},
+      "group": "bus",
+      "max": 5.759062499777201e-06,
+      "mean": 3.5238519103743607e-07,
+      "median": 3.4900000045468005e-07,
+      "min": 3.186875012772816e-07,
+      "rounds": 192234,
+      "stddev": 4.221263009860254e-08
+    },
+    "test_bench_latency_append_to_ui": {
+      "extra": {},
+      "group": "latency",
+      "max": 0.10076992099999416,
+      "mean": 0.10048960275999662,
+      "median": 0.10049894100001211,
+      "min": 0.10036414400002514,
+      "rounds": 25,
+      "stddev": 9.581856203898058e-05
+    },
+    "test_bench_latency_parse_to_ui": {
+      "extra": {},
+      "group": "latency",
+      "max": 0.00031036000001449793,
+      "mean": 0.0001942980599983457,
+      "median": 0.0001916589999950702,
+      "min": 0.00016692399998419205,
+      "rounds": 50,
+      "stddev": 2.2423205555103577e-05
+    },
+    "test_bench_map_location_burst": {
+      "extra": {},
+      "group": "maps",
+      "max": 0.0008668349999538805,
+      "mean": 0.0007673352746317732,
+      "median": 0.0007658449999894401,
+      "min": 0.0007486139999741681,
+      "rounds": 477,
+      "stddev": 1.1913978231857286e-05
+    },
+    "test_bench_pipeline_cold_backend": {
+      "extra": {},
+      "group": "pipeline",
+      "max": 0.31212421999998696,
+      "mean": 0.21962501635000536,
+      "median": 0.17451429650000705,
+      "min": 0.17030148300000292,
+      "rounds": 20,
+      "stddev": 0.058933614969546924
+    },
+    "test_bench_pipeline_corpus": {
+      "extra": {
+        "lines": 93
+      },
+      "group": "pipeline",
+      "max": 0.0036820139999917956,
+      "mean": 0.0032330295999997817,
+      "median": 0.0031997490000321704,
+      "min": 0.003128883999977461,
+      "rounds": 20,
+      "stddev": 0.00012358076125066134
+    },
+    "test_bench_pipeline_profile[group]": {
+      "extra": {
+        "lines": 440
+      },
+      "group": "pipeline",
+      "max": 0.15168570199995202,
+      "mean": 0.04565056424999625,
+      "median": 0.0208302390000199,
+      "min": 0.020424504000004617,
+      "rounds": 20,
+      "stddev": 0.05102439436787797
+    },
+    "test_bench_pipeline_profile[raid]": {
+      "extra": {
+        "lines": 1264
+      },
+      "group": "pipeline",
+      "max": 0.057478510999999344,
+      "mean": 0.05511844754999799,
+      "median": 0.054600248500037196,
+      "min": 0.05408390600001667,
+      "rounds": 20,
+      "stddev": 0.0011097588248068719
+    },
+    "test_bench_pipeline_profile[solo]": {
+      "extra": {
+        "lines": 167
+      },
+      "group": "pipeline",
+      "max": 0.008917122000013933,
+      "mean": 0.008203764650002655,
+      "median": 0.008174779999990278,
+      "min": 0.007401380000032987,
+      "rounds": 20,
+      "stddev": 0.00028673016790599793
+    },
+    "test_bench_plugin_dispatch[1-off]": {
+      "extra": {},
+      "group": "plugin-dispatch",
+      "max": 4.652900003065952e-06,
+      "mean": 4.050762889425125e-07,
+      "median": 3.998000011051772e-07,
+      "min": 3.664000018943625e-07,
+      "rounds": 154991,
+      "stddev": 5.499339015067722e-08
+    },
+    "test_bench_plugin_dispatch[1-on]": {
+      "extra": {},
+      "group": "plugin-dispatch",
+      "max": 3.436399998690831e-05,
+      "mean": 9.42140987271765e-07,
+      "median": 9.350000027552596e-07,
+      "min": 8.160000106727239e-07,
+      "rounds": 79454,
+      "stddev": 2.9592230568820184e-07
+    },
+    "test_bench_plugin_dispatch[10-off]": {
+      "extra": {},
+      "group": "plugin-dispatch",
+      "max": 1.6011750005873182e-05,
+      "mean": 1.4827533842714644e-06,
+      "median": 1.4687499998444764e-06,
+      "min": 1.3997500047935318e-06,
+      "rounds": 169091,
+      "stddev": 1.5302123775201694e-07
+    },
+    "test_bench_plugin_dispatch[10-on]": {
+      "extra": {},
+      "group": "plugin-dispatch",
+      "max": 4.994300002181262e-05,
+      "mean": 5.76234511919962e-06,
+      "median": 5.707999946480413e-06,
+      "min": 5.213000008552626e-06,
+      "rounds": 70225,
+      "stddev": 6.340057742260573e-07
+    },
+    "test_bench_plugin_dispatch[50-off]": {
+      "extra": {},
+      "group": "plugin-dispatch",
+      "max": 3.968800001530326e-05,
+      "mean": 6.333355037201312e-06,
+      "median": 6.272000007356837e-06,
+      "min": 5.966999992779165e-06,
+      "rounds": 98001,
+      "stddev": 6.305497651758475e-07
+    },
+    "test_bench_plugin_dispatch[50-on]": {
+      "extra": {},
+      "group": "plugin-dispatch",
+      "max": 8.00419999791302e-05,
+      "mean": 2.693787567400641e-05,
+      "median": 2.671600003623098e-05,
+      "min": 2.5483999991138262e-05,
+      "rounds": 30042,
+      "stddev": 1.622004539607615e-06
+    },
+    "test_bench_plugin_parser[off]": {
+      "extra": {
+        "lines": 633
+      },
+      "group": "plugin-parser",
+      "max": 0.03075200699998959,
+      "mean": 0.02827144074998955,
+      "median": 0.027991684999989275,
+      "min": 0.027367320999985623,
+      "rounds": 20,
+      "stddev": 0.0008448030080150435
+    },
+    "test_bench_plugin_parser[on]": {
+      "extra": {
+        "lines": 633
+      },
+      "group": "plugin-parser",
+      "max": 0.15240411799999265,
+      "mean": 0.03435240879999526,
+      "median": 0.028037335500016525,
+      "min": 0.027809176999994634,
+      "rounds": 20,
+      "stddev": 0.02778820390880648
+    },
+    "test_bench_qt_bridge_batch_only": {
+      "extra": {},
+      "group": "qt-bridge",
+      "max": 0.002036099000008562,
+      "mean": 0.0019495375785279372,
+      "median": 0.0019492559999889636,
+      "min": 0.001914668999972946,
+      "rounds": 503,
+      "stddev": 1.6056773475136784e-05
+    },
+    "test_bench_qt_bridge_burst": {
+      "extra": {},
+      "group": "qt-bridge",
+      "max": 0.0031516160000251148,
+      "mean": 0.0023330316858525733,
+      "median": 0.002323025000009693,
+      "min": 0.002304060000028585,
+      "rounds": 417,
+      "stddev": 5.678267989823056e-05
+    }
+  },
+  "commit": "f8bc4e8e5f3e8bcd358481f90a5e331ea9c84fe7",
+  "python": "3.12.16",
+  "ref": "refs/heads/master",
+  "run_id": "46447837118",
+  "runner": "ubuntu-latest",
+  "schema": 1,
+  "timestamp": "2026-11-30T15:14:51.764662+00:00"
+}
