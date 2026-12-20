@@ -3152,34 +3152,33 @@ because hosted runners are shared VMs and a nightly that cried wolf would
 be muted inside a week. Read it for trends, not for single runs.</p>
 <h2 id="latest-run">Latest run<a class="headerlink" href="#latest-run" title="Permanent link">&para;</a></h2>
 <ul>
-<li><strong>When</strong>: 2026-12-19T09:58:53.662996+00:00</li>
+<li><strong>When</strong>: 2026-12-20T10:02:32.603934+00:00</li>
 <li><strong>Commit</strong>: <code>f8bc4e8e5f3e</code> (refs/heads/master)</li>
 <li><strong>Runner</strong>: ubuntu-latest, Python 3.12.16</li>
-<li><strong>Recorded runs in history</strong>: 119</li>
+<li><strong>Recorded runs in history</strong>: 120</li>
 </ul>
 <p>Percentages compare against the baseline recorded on <strong>ubuntu-latest</strong> (2026-08-21, <code>d690d3e8acfa</code>).</p>
 <div class="admonition warning">
-<p class="admonition-title">19 benchmark(s) more than 15% slower than baseline</p>
+<p class="admonition-title">18 benchmark(s) more than 15% slower than baseline</p>
 <ul>
-<li><code>test_bench_bus_publish[0]</code> (+37.1%)</li>
-<li><code>test_bench_bus_publish[10]</code> (+50.9%)</li>
-<li><code>test_bench_bus_publish[1]</code> (+38.1%)</li>
-<li><code>test_bench_bus_publish[50]</code> (+67.9%)</li>
-<li><code>test_bench_bus_publish_to_firehose</code> (+30.5%)</li>
-<li><code>test_bench_latency_parse_to_ui</code> (+67.2%)</li>
-<li><code>test_bench_map_location_burst</code> (+34.0%)</li>
-<li><code>test_bench_pipeline_cold_backend</code> (+30.1%)</li>
-<li><code>test_bench_pipeline_corpus</code> (+15.6%)</li>
-<li><code>test_bench_pipeline_profile[group]</code> (+242.8%)</li>
-<li><code>test_bench_plugin_dispatch[1-off]</code> (+45.4%)</li>
-<li><code>test_bench_plugin_dispatch[1-on]</code> (+18.9%)</li>
-<li><code>test_bench_plugin_dispatch[10-off]</code> (+63.6%)</li>
-<li><code>test_bench_plugin_dispatch[10-on]</code> (+33.1%)</li>
-<li><code>test_bench_plugin_dispatch[50-off]</code> (+59.1%)</li>
-<li><code>test_bench_plugin_dispatch[50-on]</code> (+37.5%)</li>
-<li><code>test_bench_plugin_parser[on]</code> (+62.4%)</li>
-<li><code>test_bench_qt_bridge_batch_only</code> (+32.6%)</li>
-<li><code>test_bench_qt_bridge_burst</code> (+27.2%)</li>
+<li><code>test_bench_bus_publish[0]</code> (+30.0%)</li>
+<li><code>test_bench_bus_publish[10]</code> (+52.3%)</li>
+<li><code>test_bench_bus_publish[1]</code> (+38.9%)</li>
+<li><code>test_bench_bus_publish[50]</code> (+69.9%)</li>
+<li><code>test_bench_bus_publish_to_firehose</code> (+29.3%)</li>
+<li><code>test_bench_latency_parse_to_ui</code> (+76.7%)</li>
+<li><code>test_bench_map_location_burst</code> (+29.2%)</li>
+<li><code>test_bench_pipeline_cold_backend</code> (+21.1%)</li>
+<li><code>test_bench_pipeline_profile[group]</code> (+191.0%)</li>
+<li><code>test_bench_plugin_dispatch[1-off]</code> (+44.1%)</li>
+<li><code>test_bench_plugin_dispatch[1-on]</code> (+23.1%)</li>
+<li><code>test_bench_plugin_dispatch[10-off]</code> (+60.7%)</li>
+<li><code>test_bench_plugin_dispatch[10-on]</code> (+39.2%)</li>
+<li><code>test_bench_plugin_dispatch[50-off]</code> (+58.2%)</li>
+<li><code>test_bench_plugin_dispatch[50-on]</code> (+41.3%)</li>
+<li><code>test_bench_plugin_parser[on]</code> (+44.6%)</li>
+<li><code>test_bench_qt_bridge_batch_only</code> (+29.4%)</li>
+<li><code>test_bench_qt_bridge_burst</code> (+25.2%)</li>
 </ul>
 </div>
 <h2 id="eventbuspublish">EventBus.publish<a class="headerlink" href="#eventbuspublish" title="Permanent link">&para;</a></h2>
@@ -3196,32 +3195,32 @@ be muted inside a week. Read it for trends, not for single runs.</p>
 <tbody>
 <tr>
 <td><code>test_bench_bus_publish[0]</code></td>
-<td>186 ns</td>
-<td>+37.1%</td>
+<td>177 ns</td>
+<td>+30.0%</td>
 <td>⚠️</td>
 </tr>
 <tr>
 <td><code>test_bench_bus_publish[10]</code></td>
-<td>799 ns</td>
-<td>+50.9%</td>
+<td>806 ns</td>
+<td>+52.3%</td>
 <td>⚠️</td>
 </tr>
 <tr>
 <td><code>test_bench_bus_publish[1]</code></td>
-<td>251 ns</td>
-<td>+38.1%</td>
+<td>253 ns</td>
+<td>+38.9%</td>
 <td>⚠️</td>
 </tr>
 <tr>
 <td><code>test_bench_bus_publish[50]</code></td>
-<td>3.17 µs</td>
-<td>+67.9%</td>
+<td>3.21 µs</td>
+<td>+69.9%</td>
 <td>⚠️</td>
 </tr>
 <tr>
 <td><code>test_bench_bus_publish_to_firehose</code></td>
-<td>252 ns</td>
-<td>+30.5%</td>
+<td>250 ns</td>
+<td>+29.3%</td>
 <td>⚠️</td>
 </tr>
 </tbody>
@@ -3242,37 +3241,37 @@ be muted inside a week. Read it for trends, not for single runs.</p>
 <tbody>
 <tr>
 <td><code>test_bench_pipeline_cold_backend</code></td>
-<td>201.49 ms</td>
-<td>+30.1%</td>
+<td>187.60 ms</td>
+<td>+21.1%</td>
 <td>⚠️</td>
 </tr>
 <tr>
 <td><code>test_bench_pipeline_corpus</code></td>
-<td>2.32 ms</td>
-<td>+15.6%</td>
-<td>⚠️</td>
+<td>2.29 ms</td>
+<td>+14.1%</td>
+<td></td>
 </tr>
 <tr>
 <td><code>test_bench_pipeline_profile[group]</code></td>
-<td>45.19 ms</td>
-<td>+242.8%</td>
+<td>38.36 ms</td>
+<td>+191.0%</td>
 <td>⚠️</td>
 </tr>
 <tr>
 <td><code>test_bench_pipeline_profile[raid]</code></td>
-<td>38.93 ms</td>
-<td>+10.4%</td>
+<td>38.21 ms</td>
+<td>+8.4%</td>
 <td></td>
 </tr>
 <tr>
 <td><code>test_bench_pipeline_profile[solo]</code></td>
-<td>5.74 ms</td>
-<td>+13.5%</td>
+<td>5.62 ms</td>
+<td>+11.2%</td>
 <td></td>
 </tr>
 </tbody>
 </table>
-<p>Per line: <code>test_bench_pipeline_corpus</code>: 93 lines, 24.96 µs/line; <code>test_bench_pipeline_profile[group]</code>: 440 lines, 102.69 µs/line; <code>test_bench_pipeline_profile[raid]</code>: 1264 lines, 30.80 µs/line; <code>test_bench_pipeline_profile[solo]</code>: 167 lines, 34.34 µs/line.</p>
+<p>Per line: <code>test_bench_pipeline_corpus</code>: 93 lines, 24.64 µs/line; <code>test_bench_pipeline_profile[group]</code>: 440 lines, 87.17 µs/line; <code>test_bench_pipeline_profile[raid]</code>: 1264 lines, 30.23 µs/line; <code>test_bench_pipeline_profile[solo]</code>: 167 lines, 33.64 µs/line.</p>
 <p><img alt="LogPipeline.process (full backend) trend" src="../../assets/perf/pipeline.svg" /></p>
 <p><em>Mean duration relative to the first recorded run; 1.00x is that run.</em></p>
 <h2 id="plugin-subscriber-dispatch">Plugin subscriber dispatch<a class="headerlink" href="#plugin-subscriber-dispatch" title="Permanent link">&para;</a></h2>
@@ -3289,38 +3288,38 @@ be muted inside a week. Read it for trends, not for single runs.</p>
 <tbody>
 <tr>
 <td><code>test_bench_plugin_dispatch[1-off]</code></td>
-<td>291 ns</td>
-<td>+45.4%</td>
+<td>289 ns</td>
+<td>+44.1%</td>
 <td>⚠️</td>
 </tr>
 <tr>
 <td><code>test_bench_plugin_dispatch[1-on]</code></td>
-<td>706 ns</td>
-<td>+18.9%</td>
+<td>731 ns</td>
+<td>+23.1%</td>
 <td>⚠️</td>
 </tr>
 <tr>
 <td><code>test_bench_plugin_dispatch[10-off]</code></td>
-<td>1.17 µs</td>
-<td>+63.6%</td>
+<td>1.15 µs</td>
+<td>+60.7%</td>
 <td>⚠️</td>
 </tr>
 <tr>
 <td><code>test_bench_plugin_dispatch[10-on]</code></td>
-<td>4.55 µs</td>
-<td>+33.1%</td>
+<td>4.76 µs</td>
+<td>+39.2%</td>
 <td>⚠️</td>
 </tr>
 <tr>
 <td><code>test_bench_plugin_dispatch[50-off]</code></td>
-<td>5.15 µs</td>
-<td>+59.1%</td>
+<td>5.12 µs</td>
+<td>+58.2%</td>
 <td>⚠️</td>
 </tr>
 <tr>
 <td><code>test_bench_plugin_dispatch[50-on]</code></td>
-<td>21.89 µs</td>
-<td>+37.5%</td>
+<td>22.49 µs</td>
+<td>+41.3%</td>
 <td>⚠️</td>
 </tr>
 </tbody>
@@ -3341,19 +3340,19 @@ be muted inside a week. Read it for trends, not for single runs.</p>
 <tbody>
 <tr>
 <td><code>test_bench_plugin_parser[off]</code></td>
-<td>19.86 ms</td>
-<td>+9.6%</td>
+<td>19.55 ms</td>
+<td>+7.9%</td>
 <td></td>
 </tr>
 <tr>
 <td><code>test_bench_plugin_parser[on]</code></td>
-<td>29.08 ms</td>
-<td>+62.4%</td>
+<td>25.90 ms</td>
+<td>+44.6%</td>
 <td>⚠️</td>
 </tr>
 </tbody>
 </table>
-<p>Per line: <code>test_bench_plugin_parser[off]</code>: 633 lines, 31.37 µs/line; <code>test_bench_plugin_parser[on]</code>: 633 lines, 45.94 µs/line.</p>
+<p>Per line: <code>test_bench_plugin_parser[off]</code>: 633 lines, 30.89 µs/line; <code>test_bench_plugin_parser[on]</code>: 633 lines, 40.91 µs/line.</p>
 <p><img alt="Plugin parser in the chain trend" src="../../assets/perf/plugin-parser.svg" /></p>
 <p><em>Mean duration relative to the first recorded run; 1.00x is that run.</em></p>
 <h2 id="qt-bridge-buffer-coalesced-flush">Qt bridge (buffer + coalesced flush)<a class="headerlink" href="#qt-bridge-buffer-coalesced-flush" title="Permanent link">&para;</a></h2>
@@ -3370,14 +3369,14 @@ be muted inside a week. Read it for trends, not for single runs.</p>
 <tbody>
 <tr>
 <td><code>test_bench_qt_bridge_batch_only</code></td>
-<td>1.58 ms</td>
-<td>+32.6%</td>
+<td>1.54 ms</td>
+<td>+29.4%</td>
 <td>⚠️</td>
 </tr>
 <tr>
 <td><code>test_bench_qt_bridge_burst</code></td>
-<td>1.85 ms</td>
-<td>+27.2%</td>
+<td>1.82 ms</td>
+<td>+25.2%</td>
 <td>⚠️</td>
 </tr>
 </tbody>
@@ -3398,8 +3397,8 @@ be muted inside a week. Read it for trends, not for single runs.</p>
 <tbody>
 <tr>
 <td><code>test_bench_map_location_burst</code></td>
-<td>591.78 µs</td>
-<td>+34.0%</td>
+<td>570.78 µs</td>
+<td>+29.2%</td>
 <td>⚠️</td>
 </tr>
 </tbody>
@@ -3420,14 +3419,14 @@ be muted inside a week. Read it for trends, not for single runs.</p>
 <tbody>
 <tr>
 <td><code>test_bench_latency_append_to_ui</code></td>
-<td>100.53 ms</td>
+<td>100.49 ms</td>
 <td>+0.2%</td>
 <td></td>
 </tr>
 <tr>
 <td><code>test_bench_latency_parse_to_ui</code></td>
-<td>148.18 µs</td>
-<td>+67.2%</td>
+<td>156.56 µs</td>
+<td>+76.7%</td>
 <td>⚠️</td>
 </tr>
 </tbody>
